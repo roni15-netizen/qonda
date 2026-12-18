@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q Onda | Moda Praia &amp; Resort em Cabo Frio - RJ</title>
+  <meta name="description" content="Q Onda (Qonda Praia Oficial) - Sol e Mar Comércio de Roupas e Biquínis LTDA (CNPJ 53.564.935/0001-67). Moda praia, biquínis, maiôs e saídas de praia em Cabo Frio - RJ." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: '#FFFBF7',
+            sandborder: '#F1E8E0',
+            ocean: {
+              DEFAULT: '#0B3C49',
+              light: '#135466',
+              pale: '#EFF6F8',
+            },
+            turquoise: {
+              DEFAULT: '#0891B2',
+              light: '#06B6D4',
+              pale: '#ECFEFF',
+            },
+            coral: {
+              DEFAULT: '#E85D4A',
+              hover: '#D44A38',
+              pale: '#FFF1EE',
+            },
+            slatecoastal: '#4B5E65',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            coastal: '0 14px 38px -14px rgba(11, 60, 73, 0.12)',
+            coral: '0 14px 30px -10px rgba(232, 93, 74, 0.32)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFBF7;
+      color: #0B3C49;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .ocean-gradient-text {
+      background: linear-gradient(135deg, #0891B2 0%, #0B3C49 52%, #E85D4A 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-coastal-bg {
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(8, 145, 178, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 12% 82%, rgba(232, 93, 74, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 50% 45%, rgba(11, 60, 73, 0.04) 0%, transparent 55%),
+        linear-gradient(180deg, #FFFBF7 0%, #F7F2EC 100%);
+    }
+
+    .card-coastal-hover {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-coastal-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(8, 145, 178, 0.42);
+      box-shadow: 0 20px 40px -16px rgba(11, 60, 73, 0.16);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-coral selection:text-white">
+
+  <!-- ==================== CABEÇALHO FIXO ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-sand/85 backdrop-blur-md border-b border-sandborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logotipo Vetorial Exclusivo SVG (Sol & Onda) -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-turquoise-pale via-white to-coral-pale border border-sandborder flex items-center justify-center shadow-sm group-hover:scale-105 transition">
+          <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+            <!-- Sol nascente -->
+            <circle cx="16" cy="12" r="5.5" fill="#E85D4A" opacity="0.92" />
+            <!-- Raios suaves -->
+            <path d="M16 3.5V5M7.5 12H9M23 12H24.5M10 6L11.2 7.2M22 6L20.8 7.2" stroke="#E85D4A" stroke-width="1.5" stroke-linecap="round" />
+            <!-- Ondas estilizadas -->
+            <path d="M4 20.5C7 17.5 10.5 17.5 13.5 20.5C16.5 23.5 20 23.5 23 20.5C24.8 18.7 26.5 18.2 28 18.5" stroke="#0B3C49" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M5 25.5C8 22.8 11.5 22.8 14.5 25.5C17.5 28.2 21 28.2 24 25.5C25.5 24.2 26.8 23.8 28 24" stroke="#0891B2" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-ocean leading-none">
+            Q Onda
+          </span>
+          <span class="block text-[10px] tracking-[0.22em] text-turquoise uppercase mt-1 font-bold">
+            Moda Praia • Cabo Frio
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slatecoastal">
+        <a href="#inicio" class="hover:text-turquoise transition-colors">Início</a>
+        <a href="#marca" class="hover:text-turquoise transition-colors">A Marca</a>
+        <a href="#colecoes" class="hover:text-turquoise transition-colors">Coleções</a>
+        <a href="#experiencia" class="hover:text-turquoise transition-colors">Experiência</a>
+        <a href="#contato" class="hover:text-turquoise transition-colors">Contato</a>
+      </nav>
+
+      <!-- CTA + Botão Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openConsultModal('Biquínis & Maiôs')" class="bg-coral hover:bg-coral-hover text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition shadow-coral cursor-pointer">
+          Consultar Coleção
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl border border-sandborder bg-white text-ocean hover:border-turquoise transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-sandborder px-6 py-5 space-y-2 text-sm shadow-lg">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-ocean hover:bg-turquoise-pale hover:text-turquoise transition">Início</a>
+      <a href="#marca" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-ocean hover:bg-turquoise-pale hover:text-turquoise transition">A Marca</a>
+      <a href="#colecoes" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-ocean hover:bg-turquoise-pale hover:text-turquoise transition">Coleções</a>
+      <a href="#experiencia" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-ocean hover:bg-turquoise-pale hover:text-turquoise transition">Experiência</a>
+      <a href="#contato" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-ocean hover:bg-turquoise-pale hover:text-turquoise transition">Contato</a>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-coastal-bg pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-sandborder relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Texto Editorial Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-sandborder shadow-sm text-turquoise text-xs font-bold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-coral animate-pulse"></span>
+            Cabo Frio - RJ • Região dos Lagos
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.12] text-ocean">
+            A essência solar da <span class="ocean-gradient-text italic">moda praia &amp; resort</span> em Cabo Frio.
+          </h1>
+
+          <p class="text-slatecoastal text-base sm:text-lg max-w-2xl leading-relaxed">
+            Na <strong class="text-ocean font-semibold">Q Onda (Qonda Praia Oficial)</strong>, cada peça celebra o verão da Região dos Lagos com modelagem confortável, proteção UV, tecidos de alta durabilidade e estampas cheias de vida para aproveitar o sol e o mar.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="https://wa.me/5522999755659?text=Ol%C3%A1%2C%20Q%20Onda!%20Gostaria%20de%20consultar%20a%20cole%C3%A7%C3%A3o%20atual." target="_blank" rel="noopener noreferrer" class="bg-coral hover:bg-coral-hover text-white font-semibold px-7 py-4 rounded-full transition shadow-coral flex items-center gap-2.5">
+              <span>Consultar no WhatsApp</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#colecoes" class="px-7 py-4 rounded-full border border-sandborder bg-white hover:border-turquoise text-ocean font-semibold transition shadow-sm">
+              Ver Coleções
+            </a>
+          </div>
+
+          <!-- Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-sandborder max-w-xl">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-ocean">Moda Praia</p>
+              <p class="text-xs text-slatecoastal mt-0.5">Biquínis &amp; Maiôs</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-turquoise">Região dos Lagos</p>
+              <p class="text-xs text-slatecoastal mt-0.5">Cabo Frio - RJ</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-coral">Resort &amp; Sol</p>
+              <p class="text-xs text-slatecoastal mt-0.5">Varejo especializado</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Institucional Elegante -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-white border border-sandborder p-7 sm:p-9 shadow-coastal">
+            <div class="absolute -top-4 -right-4 w-28 h-28 bg-turquoise-pale rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="flex flex-col items-center text-center border border-sandborder rounded-2xl p-6 sm:p-7 bg-sand">
+              <!-- Emblema Sol & Onda SVG -->
+              <div class="w-20 h-20 rounded-full bg-gradient-to-br from-turquoise-pale via-white to-coral-pale border border-sandborder flex items-center justify-center mb-4 shadow-sm">
+                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="18" r="8" fill="#E85D4A" opacity="0.92" />
+                  <path d="M24 5.5V8M11.5 18H14M34 18H36.5M15.2 9.2L17 11M32.8 9.2L31 11" stroke="#E85D4A" stroke-width="2" stroke-linecap="round" />
+                  <path d="M6 30C10.5 25.5 15.5 25.5 20 30C24.5 34.5 29.5 34.5 34 30C37 27 39.8 26.2 42 26.8" stroke="#0B3C49" stroke-width="2.8" stroke-linecap="round" />
+                  <path d="M8 37C12.5 33 17.5 33 22 37C26.5 41 31.5 41 36 37C38.5 34.8 40.5 34.2 42 34.6" stroke="#0891B2" stroke-width="2.4" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.26em] text-turquoise font-bold">Qonda Praia Oficial</span>
+              <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ocean mt-1">Q Onda</h2>
+              <p class="text-xs text-slatecoastal mt-1.5">
+                Rua José Rodrigues Povoas • Cabo Frio - RJ
+              </p>
+
+              <div class="w-full h-px bg-sandborder my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-slatecoastal">Segunda a Sábado</span>
+                  <span class="text-ocean font-semibold">09:00 às 19:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slatecoastal">WhatsApp Oficial</span>
+                  <a href="https://wa.me/5522999755659" target="_blank" rel="noopener noreferrer" class="text-coral hover:text-coral-hover font-bold transition">(22) 99975-5659</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between text-xs text-slatecoastal px-1">
+              <span>CNPJ: 53.564.935/0001-67</span>
+              <button onclick="openConsultModal('Biquínis & Maiôs')" class="text-turquoise hover:text-coral font-bold transition cursor-pointer">
+                Consultar Peça &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. SOBRE A MARCA ==================== -->
+  <section id="marca" class="py-20 lg:py-24 border-b border-sandborder bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Narrativa Institucional -->
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-turquoise">Nossa Essência &amp; Tradição</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ocean leading-tight">
+            Estilo litorâneo, conforto real e qualidade para todos os verões.
+          </h2>
+          <p class="text-slatecoastal leading-relaxed">
+            A <strong class="text-ocean font-semibold">Q Onda (Sol e Mar Comércio de Roupas e Biquínis LTDA)</strong> (<span class="text-xs font-mono text-ocean">CNPJ 53.564.935/0001-67</span>, registrada em 19/01/2024) oferece em Cabo Frio o melhor da moda praia e resort da Região dos Lagos.
+          </p>
+          <p class="text-slatecoastal leading-relaxed">
+            Nossas coleções combinam <strong class="text-ocean font-semibold">modelagem confortável</strong>, tecidos com <strong class="text-ocean font-semibold">proteção UV</strong>, toque macio e alta durabilidade frente ao sol e ao mar.
+          </p>
+        </div>
+
+        <!-- 4 Pilares em Cards -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <!-- Pilar 1 -->
+          <div class="bg-sand border border-sandborder rounded-2xl p-6 card-coastal-hover">
+            <div class="w-11 h-11 rounded-xl bg-coral-pale text-coral flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path stroke-linecap="round" d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-ocean mb-2">Biquínis &amp; Maiôs</h3>
+            <p class="text-sm text-slatecoastal leading-relaxed">
+              Modelagens anatômicas que valorizam todos os corpos, forro confortável, cores solares e estampas exclusivas para aproveitar a praia com liberdade.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="bg-sand border border-sandborder rounded-2xl p-6 card-coastal-hover">
+            <div class="w-11 h-11 rounded-xl bg-turquoise-pale text-turquoise flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15c2.5-2.5 5.5-2.5 8 0s5.5 2.5 8 0 2-1.5 2-1.5M3 19c2.5-2.5 5.5-2.5 8 0s5.5 2.5 8 0" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-ocean mb-2">Saídas de Praia</h3>
+            <p class="text-sm text-slatecoastal leading-relaxed">
+              Cangas, chemises, vestidos leves e saídas em tecidos fluidos que transitam com elegância da areia ao passeio no fim de tarde em Cabo Frio.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="bg-sand border border-sandborder rounded-2xl p-6 card-coastal-hover">
+            <div class="w-11 h-11 rounded-xl bg-ocean-pale text-ocean flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-ocean mb-2">Acessórios de Sol</h3>
+            <p class="text-sm text-slatecoastal leading-relaxed">
+              Chapéus com abas protetoras, viseiras, bolsas espaçosas para a areia e acessórios leves que completam o visual de verão com proteção e estilo.
+            </p>
+          </div>
+
+          <!-- Pilar 4 -->
+          <div class="bg-sand border border-sandborder rounded-2xl p-6 card-coastal-hover">
+            <div class="w-11 h-11 rounded-xl bg-coral-pale text-coral flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <circle cx="12" cy="11" r="3" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-ocean mb-2">Atendimento em Cabo Frio</h3>
+            <p class="text-sm text-slatecoastal leading-relaxed">
+              Consultoria próxima para ajudar na escolha de tamanhos, combinações de peças e verificação imediata de estoque pelo WhatsApp ou na loja.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. VITRINE / CATÁLOGO FILTRÁVEL ==================== -->
+  <section id="colecoes" class="py-20 lg:py-24 bg-sand border-b border-sandborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-turquoise">Vitrine &amp; Linhas</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ocean mt-2">
+          Explore as coleções Q Onda
+        </h2>
+        <p class="text-slatecoastal text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-ocean">Consultar Disponibilidade</strong> para falar com nossa equipe em Cabo Frio.
+        </p>
+
+        <!-- Filtros -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-sandborder shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-ocean text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="biquinis" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatecoastal hover:text-ocean transition cursor-pointer">
+            Biquínis &amp; Maiôs
+          </button>
+          <button data-filter="resort" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatecoastal hover:text-ocean transition cursor-pointer">
+            Saídas &amp; Resort
+          </button>
+          <button data-filter="acessorios" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatecoastal hover:text-ocean transition cursor-pointer">
+            Acessórios
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid com 6 Cards -->
+      <div id="collectionsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="biquinis" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover relative">
+          <span class="absolute -top-3 right-5 bg-coral text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            Destaque Verão
+          </span>
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Biquínis &amp; Maiôs</span>
+              <span class="text-xs font-semibold text-turquoise bg-turquoise-pale px-2.5 py-1 rounded-full">Proteção UV</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Biquínis &amp; Conjuntos Solares</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Cortininha, meia-taça, asa delta e hot pants em tecidos com toque gelado, elasticidade confortável e estampas inspiradas no litoral.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Diversos tamanhos e cores</span>
+            <button onclick="openConsultModal('Biquínis & Conjuntos Solares')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="biquinis" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Biquínis &amp; Maiôs</span>
+              <span class="text-xs font-semibold text-ocean bg-ocean-pale px-2.5 py-1 rounded-full">Clássico &amp; Moderno</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Maiôs &amp; Bodies Resort</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Peças versáteis que unem sustentação e elegância, perfeitas tanto para o banho de mar quanto para compor looks de fim de tarde como body.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Modelagem anatômica</span>
+            <button onclick="openConsultModal('Maiôs & Bodies Resort')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="resort" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-turquoise font-bold">Saídas &amp; Resort</span>
+              <span class="text-xs font-semibold text-coral bg-coral-pale px-2.5 py-1 rounded-full">Tecido Leve</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Saídas de Praia &amp; Chemises</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Chemises, vestidos fluidos, pantalonas e cangas coordenadas que trazem frescor, movimento e sofisticação para o seu pós-praia.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Frescor e caimento</span>
+            <button onclick="openConsultModal('Saídas de Praia & Chemises')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="acessorios" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover relative">
+          <span class="absolute -top-3 right-5 bg-turquoise text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            Proteção Solar
+          </span>
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-turquoise font-bold">Acessórios</span>
+              <span class="text-xs font-semibold text-ocean bg-ocean-pale px-2.5 py-1 rounded-full">Fator UV 50+</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Camisas UV &amp; Proteção Solar</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Peças leves de secagem rápida com proteção solar para adultos e crianças aproveitarem a praia, passeios de barco e esportes ao ar livre com segurança.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Cuidado com a pele</span>
+            <button onclick="openConsultModal('Camisas UV & Proteção Solar')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="resort" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ocean font-bold">Saídas &amp; Resort</span>
+              <span class="text-xs font-semibold text-turquoise bg-turquoise-pale px-2.5 py-1 rounded-full">Edição Verão</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Moda Resort &amp; Pós-Praia</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Conjuntos leves, pareôs, shorts e saias fluidas com estampas tropicais para você aproveitar o melhor da brisa e do pôr do sol em Cabo Frio.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Leveza e elegância</span>
+            <button onclick="openConsultModal('Moda Resort & Pós-Praia')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="acessorios" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Acessórios</span>
+              <span class="text-xs font-semibold text-coral bg-coral-pale px-2.5 py-1 rounded-full">Essenciais</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Bolsas, Chapéus &amp; Acessórios de Praia</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Detalhes que completam o visual de verão: chapéus com abas protetoras, bolsas espaçosas para a areia, viseiras e acessórios leves.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Visual completo</span>
+            <button onclick="openConsultModal('Bolsas, Chapéus & Acessórios de Praia')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="infantil" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-ocean font-bold">Infantil &amp; Praia</span>
+              <span class="text-xs font-semibold text-turquoise bg-turquoise-pale px-2.5 py-1 rounded-full">Fator UV 50+</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Linha Infantil &amp; Camisas UV</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Proteção e diversão para as crianças aproveitarem o sol de Cabo Frio com camisas térmicas UV, maiôs, sungas e conjuntos confortáveis.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Cuidado com a pele</span>
+            <button onclick="openConsultModal('Linha Infantil & Camisas UV')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="resort" class="collection-card reveal bg-white border border-sandborder rounded-3xl p-6 flex flex-col justify-between card-coastal-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Saídas &amp; Resort</span>
+              <span class="text-xs font-semibold text-coral bg-coral-pale px-2.5 py-1 rounded-full">Acessórios</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ocean mt-3">Bolsas, Chapéus &amp; Acessórios Praia</h3>
+            <p class="text-sm text-slatecoastal mt-2 leading-relaxed">
+              Detalhes que completam o visual de verão: chapéus com abas protetoras, bolsas espaçosas para a areia, viseiras e acessórios leves.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-sandborder flex items-center justify-between">
+            <span class="text-xs text-slatecoastal font-medium">Visual completo</span>
+            <button onclick="openConsultModal('Bolsas, Chapéus & Acessórios Praia')" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. FAIXA DE DESTAQUE / EXPERIÊNCIA ==================== -->
+  <section id="experiencia" class="py-20 bg-white border-b border-sandborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="rounded-3xl bg-gradient-to-r from-ocean via-ocean-light to-turquoise p-8 sm:p-12 shadow-coastal text-white relative overflow-hidden">
+        <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-turquoise-pale">Atendimento Personalizado</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+              Quer conferir estampas, tamanhos ou separar sua peça favorita?
+            </h2>
+            <p class="text-white/85 leading-relaxed text-sm sm:text-base">
+              Fale diretamente com a equipe da <strong class="text-white">Q Onda</strong> em Cabo Frio. Ajudamos você a escolher a modelagem ideal e confirmamos a disponibilidade na hora pelo WhatsApp ou telefone.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+            <a href="https://wa.me/5522999755659?text=Ol%C3%A1%2C%20Q%20Onda!%20Gostaria%20de%20verificar%20tamanhos%20e%20estampas%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-coral hover:bg-coral-hover text-white font-semibold px-8 py-4 rounded-full transition shadow-coral text-center">
+              WhatsApp: (22) 99975-5659
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. CONTATO, LOCALIZAÇÃO & FORMULÁRIO RÁPIDO ==================== -->
+  <section id="contato" class="py-20 lg:py-24 bg-sand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Cartões de Localização & Contato -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-turquoise">Onde Estamos</span>
+            <h2 class="font-serif text-3xl font-bold text-ocean mt-2">Visite a Q Onda em Cabo Frio</h2>
+            <p class="text-slatecoastal text-sm mt-2 leading-relaxed">
+              Venha conhecer nossa coleção completa pessoalmente ou envie sua consulta pelo formulário ao lado.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <!-- Endereço Oficial -->
+            <div class="p-5 rounded-2xl bg-white border border-sandborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-turquoise font-bold">Endereço Oficial</p>
+              <p class="text-ocean font-bold text-base mt-1">Rua José Rodrigues Povoas</p>
+              <p class="text-slatecoastal mt-0.5">Cabo Frio - RJ • CEP 28924-180</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Rua+Jose+Rodrigues+Povoas+Cabo+Frio+RJ+28924180" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-xs font-bold text-coral hover:text-coral-hover transition">
+                <span>Abrir rota no Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- WhatsApp e Telefone Fixo -->
+            <!-- WhatsApp -->
+            <div class="p-5 rounded-2xl bg-white border border-sandborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-coral font-bold">WhatsApp &amp; Atendimento</p>
+              <p class="text-ocean font-bold text-base mt-1">(22) 99975-5659 <span class="text-xs font-normal text-slatecoastal">(Contato Oficial)</span></p>
+              <a href="https://wa.me/5522999755659" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-bold text-turquoise hover:underline mt-1.5">
+                Iniciar conversa no WhatsApp &rarr;
+              </a>
+            </div>
+
+            <!-- E-mails -->
+            <div class="p-5 rounded-2xl bg-white border border-sandborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-ocean font-bold">E-mail de Atendimento</p>
+              <a href="mailto:atendimentoqonda@gmail.com" class="text-ocean font-semibold mt-1 block hover:text-turquoise transition break-all">
+                atendimentoqonda@gmail.com
+              </a>
+              <a href="mailto:lojaqonda@gmail.com" class="text-slatecoastal text-xs mt-0.5 block hover:text-turquoise transition break-all">
+                lojaqonda@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de Consulta com Protocolo QO-XXXX -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-white border border-sandborder rounded-3xl p-6 sm:p-8 shadow-coastal">
+            <h3 class="font-serif text-2xl font-bold text-ocean">Consultar Disponibilidade</h3>
+            <p class="text-sm text-slatecoastal mt-1 mb-6">
+              Preencha os campos abaixo para gerar seu protocolo exclusivo (<span class="font-mono font-bold text-turquoise">QO-XXXX</span>), copiar a mensagem ou enviar direto para o WhatsApp da loja.
+            </p>
+
+            <form id="quickConsultForm" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickName" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1.5">Seu Nome *</label>
+                  <input type="text" id="quickName" required placeholder="Ex: Marina Costa" class="w-full px-4 py-3 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+                </div>
+                <div>
+                  <label for="quickPhone" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1.5">Seu WhatsApp / Telefone *</label>
+                  <input type="tel" id="quickPhone" required placeholder="(22) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickCategory" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1.5">Linha de Interesse *</label>
+                  <select id="quickCategory" class="w-full px-4 py-3 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise">
+                    <option value="Biquínis & Conjuntos Solares">Biquínis &amp; Conjuntos Solares</option>
+                    <option value="Maiôs & Bodies Resort">Maiôs &amp; Bodies Resort</option>
+                    <option value="Saídas de Praia & Chemises">Saídas de Praia &amp; Chemises</option>
+                    <option value="Camisas UV & Proteção Solar">Camisas UV &amp; Proteção Solar</option>
+                    <option value="Moda Resort & Pós-Praia">Moda Resort &amp; Pós-Praia</option>
+                    <option value="Bolsas, Chapéus & Acessórios de Praia">Bolsas, Chapéus &amp; Acessórios de Praia</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickDetails" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1.5">Tamanho / Cor / Observação *</label>
+                  <input type="text" id="quickDetails" required placeholder="Ex: Tamanho M, estampa tropical" class="w-full px-4 py-3 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+                </div>
+              </div>
+
+              <div id="quickError" class="hidden p-3.5 rounded-xl bg-coral-pale border border-coral/30 text-coral text-xs font-semibold"></div>
+
+              <button type="submit" class="w-full bg-coral hover:bg-coral-hover text-white font-bold py-3.5 rounded-xl transition shadow-coral cursor-pointer">
+                Gerar Protocolo de Consulta
+              </button>
+            </form>
+
+            <!-- Resultado do Protocolo -->
+            <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-sand border border-turquoise/35 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-serif text-base font-bold text-ocean">Protocolo Gerado com Sucesso</span>
+                <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-ocean text-white font-mono text-xs font-bold"></span>
+              </div>
+
+              <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-ocean bg-white p-3.5 rounded-xl border border-sandborder leading-relaxed"></pre>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="copyMessageText('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-sandborder bg-white hover:border-turquoise text-ocean text-xs font-bold transition cursor-pointer">
+                    Copiar Mensagem
+                  </button>
+                  <button type="button" onclick="openWhatsAppFromSummary('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-turquoise hover:bg-ocean text-white text-xs font-bold transition cursor-pointer">
+                    Enviar no WhatsApp
+                  </button>
+                </div>
+                <span id="quickCopyFeedback" class="text-xs text-turquoise font-bold hidden">Mensagem copiada!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-white border-t border-sandborder py-12 text-xs text-slatecoastal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-sandborder">
+        <div>
+          <span class="font-serif text-xl font-bold text-ocean">Q Onda</span>
+          <p class="mt-1 text-slatecoastal">Qonda Praia Oficial • Moda Praia &amp; Resort em Cabo Frio - RJ.</p>
+        </div>
+        <div class="flex flex-wrap gap-6 font-semibold">
+          <a href="#inicio" class="hover:text-turquoise transition">Início</a>
+          <a href="#marca" class="hover:text-turquoise transition">A Marca</a>
+          <a href="#colecoes" class="hover:text-turquoise transition">Coleções</a>
+          <a href="#experiencia" class="hover:text-turquoise transition">Experiência</a>
+          <a href="#contato" class="hover:text-turquoise transition">Contato</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-ocean font-bold">
+            Razão Social: SOL E MAR COMERCIO DE ROUPAS E BIQUINIS LTDA • Nome Fantasia: Q Onda • CNPJ: 53.564.935/0001-67
+          </p>
+          <p>
+            Rua José Rodrigues Povoas — Cabo Frio - RJ, CEP 28924-180 • WhatsApp: (22) 99975-5659 • E-mail: atendimentoqonda@gmail.com
+          </p>
+        </div>
+        <p class="sm:text-right text-slatecoastal">
+          &copy; <span id="currentYear"></span> Q Onda / Sol e Mar Comércio de Roupas e Biquínis LTDA. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 7. MODAL DE CONSULTA RÁPIDA ==================== -->
+  <div id="consultModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean/65 backdrop-blur-sm p-4">
+    <div class="bg-white border border-sandborder rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl">
+      <button onclick="closeConsultModal()" aria-label="Fechar janela" class="absolute top-4 right-4 text-slatecoastal hover:text-ocean p-1.5 rounded-xl hover:bg-sand transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-turquoise font-bold">Consulta Rápida</span>
+      <h3 class="font-serif text-2xl font-bold text-ocean mt-1">Q Onda • Cabo Frio</h3>
+      <p class="text-xs text-slatecoastal mt-1 mb-5">Gere seu protocolo e envie diretamente para o WhatsApp oficial da loja.</p>
+
+      <form id="modalConsultForm" class="space-y-4" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1">Seu Nome *</label>
+          <input type="text" id="modalName" required placeholder="Digite seu nome" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1">Seu WhatsApp / Telefone *</label>
+          <input type="tel" id="modalPhone" required placeholder="(22) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+        </div>
+
+        <div>
+          <label for="modalCategory" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1">Linha / Coleção *</label>
+          <select id="modalCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise">
+            <option value="Biquínis & Conjuntos Solares">Biquínis &amp; Conjuntos Solares</option>
+            <option value="Maiôs & Bodies Resort">Maiôs &amp; Bodies Resort</option>
+            <option value="Saídas de Praia & Chemises">Saídas de Praia &amp; Chemises</option>
+            <option value="Camisas UV & Proteção Solar">Camisas UV &amp; Proteção Solar</option>
+            <option value="Moda Resort & Pós-Praia">Moda Resort &amp; Pós-Praia</option>
+            <option value="Bolsas, Chapéus & Acessórios de Praia">Bolsas, Chapéus &amp; Acessórios de Praia</option>
+            <option value="Biquínis & Maiôs">Biquínis &amp; Maiôs</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalDetails" class="block text-xs uppercase tracking-wider text-slatecoastal font-semibold mb-1">Tamanho / Estampa / Observação *</label>
+          <input type="text" id="modalDetails" required placeholder="Ex: Tamanho P ou M, cor lisa" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandborder text-ocean text-sm focus:outline-none focus:border-turquoise" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-coral-pale border border-coral/30 text-coral text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-coral hover:bg-coral-hover text-white font-bold py-3 rounded-xl transition shadow-coral cursor-pointer">
+          Gerar Protocolo
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-sand border border-turquoise/35 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-serif text-sm font-bold text-ocean">Protocolo Confirmado</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-ocean text-white font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-ocean bg-white p-3 rounded-xl border border-sandborder leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copyMessageText('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-sandborder bg-white hover:border-turquoise text-ocean text-xs font-bold transition cursor-pointer">
+              Copiar Mensagem
+            </button>
+            <button type="button" onclick="openWhatsAppFromSummary('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-turquoise hover:bg-ocean text-white text-xs font-bold transition cursor-pointer">
+              Enviar no WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-turquoise font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    const WHATSAPP_NUMBER = '5522999755659';
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro interativo da vitrine
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const collectionCards = document.querySelectorAll('.collection-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-ocean', 'text-white', 'font-bold');
+          b.classList.add('text-slatecoastal', 'font-semibold');
+        });
+        btn.classList.add('bg-ocean', 'text-white', 'font-bold');
+        btn.classList.remove('text-slatecoastal', 'font-semibold');
+
+        const filter = btn.getAttribute('data-filter');
+        collectionCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal de Consulta Rápida
+    const consultModal = document.getElementById('consultModal');
+    const modalCategorySelect = document.getElementById('modalCategory');
+
+    function openConsultModal(categoryName) {
+      if (categoryName && modalCategorySelect) {
+        modalCategorySelect.value = categoryName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      consultModal.classList.remove('hidden');
+      consultModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeConsultModal() {
+      consultModal.classList.add('hidden');
+      consultModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    consultModal.addEventListener('click', (e) => {
+      if (e.target === consultModal) closeConsultModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !consultModal.classList.contains('hidden')) {
+        closeConsultModal();
+      }
+    });
+
+    // Geração de protocolo exclusivo QO-XXXX
+    function buildConsultProtocol(name, phone, category, details) {
+      const protocol = 'QO-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `Q ONDA - CABO FRIO/RJ (CNPJ: 53.564.935/0001-67)\n` +
+        `Protocolo de Consulta: ${protocol}\n` +
+        `Cliente: ${name}\n` +
+        `Contato: ${phone}\n` +
+        `Linha/Coleção: ${category}\n` +
+        `Tamanho/Detalhes: ${details}\n` +
+        `Loja: Rua José Rodrigues Povoas - Cabo Frio - RJ`;
+
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário da página
+    document.getElementById('quickConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const category = document.getElementById('quickCategory').value;
+      const details = document.getElementById('quickDetails').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !details) {
+        errorBox.textContent = 'Por favor, preencha seu nome, WhatsApp e detalhes de tamanho/cor para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildConsultProtocol(name, phone, category, details);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do formulário do modal
+    document.getElementById('modalConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const category = modalCategorySelect.value;
+      const details = document.getElementById('modalDetails').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !details) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildConsultProtocol(name, phone, category, details);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar mensagem com 1 clique
+    function copyMessageText(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto acima para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto no WhatsApp
+    function openWhatsAppFromSummary(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Q Onda! Gostaria de consultar disponibilidade:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
